@@ -76,3 +76,29 @@ main {
   color: var(--text-color-primary);
   box-shadow: 0px 4px 16px rgba(2, 6, 23, 0.25);
 }
+
+@media (max-width: 900px) {
+  .container {
+    padding-inline: 20px;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "featured"
+      "weekly"
+      "ai"
+      "aside";
+    row-gap: 48px;
+  }
+
+  @media (max-width: 480px) {
+    .container {
+      padding-inline: 16px;
+    }
+
+    main {
+      margin-block: 24px;
+    }
+  }
+}

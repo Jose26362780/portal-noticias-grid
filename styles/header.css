@@ -23,3 +23,23 @@
   border-inline: none;
   justify-content: space-between;
 }
+
+
+@media (max-width: 900px) {
+  #secondary {
+    grid-auto-flow: column;
+    justify-content: start;
+    gap: 24px;
+    overflow-x: auto;
+  }
+
+  #secondary a {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  #primary strong {
+    display: none;
+  }
+}
